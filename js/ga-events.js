@@ -16,3 +16,12 @@ export function getUTM() {
     utm_term: p.get("utm_term") || ""
   };
 }
+
+// 구글애즈 이벤트 세팅
+Document.querySelector(".btn").addEventListener("click", function() {
+  gtag("event", "clicked_enter_button", {
+    event_category: "engagement",
+    event_label: "view_enter",
+    value: 1
+  });
+});
